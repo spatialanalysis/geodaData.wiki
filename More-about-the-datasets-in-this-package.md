@@ -1,0 +1,7 @@
+The datasets in geodaData provide the datasets on the GeoDa Data and Lab site in an R-friendly format. 
+
+The original datasets were compiled over a period of 20 years and thus have not been standardized into any legible format (i.e. names are inconsistent, variables are inconsistent, metadata is not properly provided for all datasets, origins of other datasets have been lost). From talking to Julia Koschinsky, there were three main stages in putting together the GeoDa data site:
+
+1. Historical, small scale datasets. These are spatial datasets used in older papers, such as the Guerry dataset, the Columbus dataset, and so on. I believe this data comes from the time Julia and Luc were at UIUC. They are mainly stored for archival purposes.
+2. Medium teaching datasets. These are medium-size datasets that were put together for the GeoDa documentation at Arizona State University, and include the city-wide housing datasets (Boston, Seattle, etc).
+3. Modern, larger-scale datasets. After the Center for Spatial Data Science was established at the University of Chicago in 2017, Luc started collecting datasets cleaned by students for their class projects (i.e. Introduction to Spatial Data Science). These are slightly larger and often come from open data portals or companies, and include AirBnb data, the Chicago health data, and more.
