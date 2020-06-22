@@ -1,4 +1,4 @@
-The datasets in geodaData provide the datasets on the GeoDa Data and Lab site in an R-friendly format. 
+The datasets in geodaData provide the datasets on the [GeoDa Data and Lab](https://geodacenter.github.io/data-and-lab/) site in an R-friendly format. However, it is important to note that the datasets themselves may not be consistent, and this post attempts to explain why.
 
 The original datasets were compiled over a period of 20 years and thus have not been standardized into any legible format (i.e. names are inconsistent, variables are inconsistent, metadata is not properly provided for all datasets, origins of other datasets have been lost). From talking to Julia Koschinsky, there were three main stages in putting together the GeoDa data site:
 
