@@ -6,6 +6,6 @@
 7. Run `devtools::install()` in the console (or click on "Install and Restart" in the Build panel) to build the package and restart R. Check that `nyc` and `?nyc` both work. You added a new dataset to the package!
 8. Run `pkgdown::build_site()` in the console to build the package website from the new documentation.
 9. Add, commit and push your changes.
-10. (optional) You can edit README.Rmd to mention the dataset you just added. Click "Knit" and it will generate README.md (the reason for this workflow is in case you want to include R code in the Rmd).
+10. (optional) You can edit README.Rmd to mention the dataset you just added. Click "Knit" and it will generate README.md (the reason for this workflow is in case you want to include [runnable R code in the README](https://r-pkgs.org/release.html#README)).
 
 For additional reading on how to develop an R package, you can read [R Packages](https://r-pkgs.org/) or the [rOpenSci package development guide](https://devguide.ropensci.org/).
